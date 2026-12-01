@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F8FC">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/logo"
+            android:contentDescription="WattPocket App Logo"
+            android:scaleType="fitCenter"
+            android:layout_marginBottom="10dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About WattPocket"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#26332A"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Monthly Electricity Bill Calculator"
+            android:textSize="16sp"
+            android:textColor="#667366"
+            android:layout_marginBottom="24dp" />
+
+        <!-- App Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Developer Profile Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/about_card_bg"
+            android:padding="16dp">
+
+            <ImageView
+                android:layout_width="73dp"
+                android:layout_height="94dp"
+                android:layout_marginEnd="16dp"
+                android:contentDescription="Developer profile photo"
+                android:scaleType="centerCrop"
+                android:src="@drawable/profilepic" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Developer Information"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#26332A"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="SABRINA BINTI AHMAD BASUKI&#10;Student ID: 2024206274&#10;Course: ICT602"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333"
+                    android:lineSpacingExtra="4dp" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/txtWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Visit WattPocket ↗"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#4A90C6"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginBottom="24dp" />
+
+
+        <!-- How to Use Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/about_card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How to Use WattPocket"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#26332A"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Select the billing month.
+                                \n\n2. Enter your electricity usage in kWh (between 1 and 1000).
+                                \n\n3. Select your rebate percentage (0% to 5%).
+                                \n\n4. Tap Calculate Bill to calculate your electricity charges and final cost.
+                                \n\n5. Your bill results will appear on the calculator page.
+                                \n\n6. Tap  History to view previously saved bills.
+                                \n\n7. Select a bill from the history list to view its details.
+                                \n\n8. On the Bill Details page, you can edit or delete a saved bill.
+                                \n\n9. All bill records are stored locally on your device and can be accessed offline."
+                android:textSize="15sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="5dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 WattPocket. All rights reserved."
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:layout_marginBottom="24dp" />
+
+    </LinearLayout>
+    </ScrollView>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:background="@drawable/bottom_nav_bg"
+        android:elevation="8dp">
+
+        <TextView
+            android:id="@+id/navCalculatorAbout"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="🧮\n Calculator"
+            android:textColor="#ffff"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/navHistoryAbout"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="📋 \nHistory"
+            android:textColor="#ffff"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/navAboutCurrent"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="ℹ️\n About"
+            android:textColor="#ffff"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</LinearLayout>

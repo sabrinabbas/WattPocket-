@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F8FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bill Details"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#263228"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Complete information for this bill"
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:paddingBottom="24dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bill_details_card_bg"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/detailMonth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Month:"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#263228"
+                android:paddingBottom="16dp"/>
+
+            <TextView
+                android:id="@+id/detailUnits"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Units:"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#263228"
+                android:paddingBottom="16dp"/>
+
+            <TextView
+                android:id="@+id/detailCharges"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total Charges:"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#263228"
+                android:paddingBottom="16dp"/>
+
+            <TextView
+                android:id="@+id/detailRebate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rebate:"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#263228"
+                android:paddingBottom="16dp"/>
+
+            <TextView
+                android:id="@+id/detailFinalCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Final Cost:"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#263228"/>
+
+            <Button
+                android:id="@+id/btnEditBill"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="EDIT BILL"
+                android:layout_marginTop="24dp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#4A90C6"/>
+
+            <Button
+                android:id="@+id/btnDeleteBill"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="DELETE BILL"
+                android:layout_marginTop="8dp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#C96B64"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

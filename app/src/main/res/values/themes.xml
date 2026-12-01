@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.WattPocket_SABRINA_CDCS2405C"
+        parent="Theme.AppCompat.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.WattPocket_SABRINA_CDCS2405C"
+        parent="Base.Theme.WattPocket_SABRINA_CDCS2405C" />
+
+</resources>

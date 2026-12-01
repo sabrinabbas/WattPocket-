@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F8FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Bill"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#263228"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update your electricity bill information"
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:paddingBottom="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Month"
+            android:textColor="#263228"
+            android:textSize="16sp"
+            android:paddingBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/editSpinnerMonth"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#FFFFFF"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Units (kWh)"
+            android:textColor="#263228"
+            android:textSize="16sp"
+            android:paddingTop="20dp"
+            android:paddingBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/editUnits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter units (1 - 1000)"
+            android:inputType="number"
+            android:maxLength="4"
+            android:padding="14dp"
+            android:background="#FFFFFF"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rebate"
+            android:textColor="#263228"
+            android:textSize="16sp"
+            android:paddingTop="20dp"
+            android:paddingBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/editSpinnerRebate"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnUpdateBill"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="UPDATE BILL"
+            android:layout_marginTop="28dp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4A90C6"/>
+
+        <Button
+            android:id="@+id/btnCancelEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CANCEL"
+            android:layout_marginTop="8dp"
+            android:textColor="#263228"
+            android:backgroundTint="#DCEAF7"/>
+
+    </LinearLayout>
+
+</ScrollView>
